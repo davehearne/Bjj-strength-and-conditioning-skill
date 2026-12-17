@@ -34,13 +34,14 @@ Ask for anything not already given. Ask in one compact message, not one question
 12. Full gym, home gym, or kettlebells/bodyweight only (default full gym)
 
 **Strength baseline**
-13. Current rep max on bench press, back squat and deadlift, as weight x reps (e.g. 100 kg x 5). If missing, prescribe by RPE only and say so.
+13. Current max on bench press, back squat and deadlift: either a tested 1RM (e.g. 140 kg) or a rep max as weight x reps (e.g. 100 kg x 5). If missing, prescribe by RPE only and say so.
 
 ## 2. Set loads
 
-- Estimate 1RM with Epley: `1RM = weight x (1 + reps / 30)`. Only trust it for sets of 10 reps or fewer.
-- Training max (TM) = 90% of estimated 1RM. Prescribe main-lift percentages off the TM, rounded to the nearest 2.5 kg.
-- Show the estimated 1RM and TM for each lift at the top of the plan.
+- If a tested 1RM is given, use it as is.
+- If a rep max is given, estimate 1RM with Epley: `1RM = weight x (1 + reps / 30)`. Only trust it for sets of 10 reps or fewer.
+- Training max (TM) = 90% of the 1RM. Prescribe main-lift percentages off the TM, rounded to the nearest 2.5 kg.
+- Show the 1RM (marked tested or estimated) and TM for each lift at the top of the plan.
 - For lifts with no baseline, use RPE (e.g. 3 x 5 @ RPE 7).
 
 ## 3. Programming rules
@@ -90,8 +91,10 @@ If a competition date is given, count weeks back from it and override the normal
 
 1. **Athlete summary:** key intake answers, est. 1RM and TM per lift, block layout (e.g. "Weeks 1-4 build, 5-8 build, 9-10 speed, 11 deload, comp week 12").
 2. **Weekly schedule:** which day each S&C session sits on relative to BJJ.
-3. **Week-by-week plan:** a table per week: Day | Exercise | Sets x Reps | Load (kg or % TM or RPE) | Rest | Notes.
-4. **Coaching notes:** warm-up (10 min: general, then ramp sets), how to adjust if the athlete is beaten up from rolling (drop to the deload version of that day), and when to retest rep maxes (end of each block).
+3. **Session templates:** one table per S&C session (e.g. Session A, Session B): # | Exercise | Sets x Reps | Rest | Notes. Main lifts say "see loads table"; accessories and conditioning rounds are set here, with any per-block changes in a small table underneath.
+4. **Week-by-week loads:** ONE table covering every week: Week | Week of (date) | Phase | one column per main lift, each cell as sets x reps @ kg. Do not write a separate table for each week.
+5. **Competition taper:** the speed-week additions to the templates, and a day-by-day table for comp week. Check which weekday the competition falls on and count back from it.
+6. **Coaching notes:** warm-up (10 min: general, then ramp sets), how to adjust if the athlete is beaten up from rolling (drop to the deload version of that day), and when to retest rep maxes (end of each block).
 
 Keep it practical: exercise names a coach would recognise, no more than 6-7 exercises per session, and sessions that fit the stated length.
 
