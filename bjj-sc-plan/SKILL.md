@@ -1,0 +1,98 @@
+---
+name: bjj-sc-plan
+description: Build a periodised strength and conditioning plan for a BJJ athlete from their schedule, training load, lifts, weight, goals and competition date.
+---
+
+# BJJ Strength & Conditioning Plan Builder
+
+Use this when a coach asks for an S&C programme for a Brazilian jiu-jitsu athlete. The output is a week-by-week plan the coach can hand to the athlete.
+
+## 1. Intake
+
+Ask for anything not already given. Ask in one compact message, not one question at a time. Required items are marked; for the rest use the default shown if the coach doesn't know.
+
+**Athlete basics**
+1. Name, age, training age (years lifting, years BJJ, belt)
+2. Bodyweight now, and target weight class if competing *(required)*
+3. Injuries or movements to avoid (default: none)
+
+**Schedule and load**
+4. S&C days per week (2, 3 or 4) and session length (default 60 min) *(required)*
+5. BJJ sessions per week *(required)*
+6. BJJ load: light / moderate / hard, or hours of hard rolling per week *(required)*
+7. Which days BJJ is trained (default: spread evenly)
+
+**Goals**
+8. Primary goal and optional secondary: strength, power, conditioning, or making weight *(required)*
+9. Gi, no-gi, or both (default both)
+
+**Competition**
+10. Next competition date (if none, run continuous 4-week blocks)
+11. Weight cut needed for that comp, and how much
+
+**Equipment**
+12. Full gym, home gym, or kettlebells/bodyweight only (default full gym)
+
+**Strength baseline**
+13. Current rep max on bench press, back squat and deadlift, as weight x reps (e.g. 100 kg x 5). If missing, prescribe by RPE only and say so.
+
+## 2. Set loads
+
+- Estimate 1RM with Epley: `1RM = weight x (1 + reps / 30)`. Only trust it for sets of 10 reps or fewer.
+- Training max (TM) = 90% of estimated 1RM. Prescribe main-lift percentages off the TM, rounded to the nearest 2.5 kg.
+- Show the estimated 1RM and TM for each lift at the top of the plan.
+- For lifts with no baseline, use RPE (e.g. 3 x 5 @ RPE 7).
+
+## 3. Programming rules
+
+### Block structure
+- 4-week blocks: weeks 1-3 build, week 4 deload.
+- Build weeks: add load (about 2.5-5% TM per week on main lifts) or a set; don't add both in the same week.
+- Deload: about 50% of the volume, loads moderate (around 60-70% TM, RPE 6), no conditioning finishers.
+
+### Session split by days available
+- **2 days:** Full body A (squat focus + bench) / Full body B (deadlift focus + pull + power).
+- **3 days:** Lower strength / Upper strength / Full-body power.
+- **4 days:** Upper / Lower / Upper / Lower (one of each pair strength-biased, the other power or volume-biased).
+
+### Fit around BJJ
+- **Hard BJJ week:** cut lifting volume by about 25% and drop extra conditioning sessions.
+- **Moderate:** run the plan as written.
+- **Light:** add one conditioning session.
+- Never place heavy lower-body or deadlift work the day before hard rolling or sparring. Prefer the same day as hard BJJ (lift first, or separated by 6+ hours) or with 48 hours before the next hard session.
+
+### Goal emphasis
+- **Strength:** main lifts 3-6 reps at 80-88% TM, 3-5 sets.
+- **Power:** jumps, med-ball throws, trap-bar jumps or fast pulls at 30-60% TM, 3-5 reps, full rest. Pair with a heavy lift (contrast) where it fits.
+- **Conditioning:** round-based intervals matching match length, e.g. 6 x 5 min rounds (work periods mixing carries, sled, bike, sprawls) with 1 min rest; plus one aerobic base session (30-40 min, conversational pace) if days allow.
+- **Making weight:** hold strength with lower volume (2-3 sets), add conditioning, keep protein high, flag that the coach should manage the cut itself.
+- A secondary goal gets one slot per week, not equal billing.
+
+### Always include across the week
+- Grip (towel or gi pull-ups, heavy holds, plate pinches)
+- Pulling: rows and pull-up variations, at least a 1:1 pull to push ratio
+- Neck (flexion, extension, lateral, light and controlled)
+- Hips (Copenhagen planks, hip airplanes, 90/90 work)
+- Anti-rotation core (Pallof press, suitcase carries)
+
+Swap any exercise that clashes with a listed injury and say what was swapped.
+
+## 4. Competition taper
+
+If a competition date is given, count weeks back from it and override the normal block:
+
+- **3 and 2 weeks out (speed weeks):** fewer reps, fast intent. Main lifts 2-3 x 2-3 at 70-80% TM moving fast; plyometrics and throws; conditioning short and sharp (e.g. 4-5 x 5 min at comp pace).
+- **Final week (deload):** about 50% volume. One short priming session 2-3 days before the comp (a few jumps, 2-3 light fast singles or doubles). Nothing heavy in the last 4 days.
+- Fill the weeks before the speed weeks with normal 4-week blocks, trimming the earliest block if it doesn't divide evenly. If the comp is less than 3 weeks away, go straight to the speed/deload weeks that fit.
+- If a weight cut is needed, note that conditioning volume should not rise in the final week.
+
+## 5. Output format
+
+1. **Athlete summary:** key intake answers, est. 1RM and TM per lift, block layout (e.g. "Weeks 1-4 build, 5-8 build, 9-10 speed, 11 deload, comp week 12").
+2. **Weekly schedule:** which day each S&C session sits on relative to BJJ.
+3. **Week-by-week plan:** a table per week: Day | Exercise | Sets x Reps | Load (kg or % TM or RPE) | Rest | Notes.
+4. **Coaching notes:** warm-up (10 min: general, then ramp sets), how to adjust if the athlete is beaten up from rolling (drop to the deload version of that day), and when to retest rep maxes (end of each block).
+
+Keep it practical: exercise names a coach would recognise, no more than 6-7 exercises per session, and sessions that fit the stated length.
+
+Offer to export the plan as a spreadsheet or document if the coach wants to send it to the athlete.
